@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<libros>
+    <libro titulo="Cien años de soledad" autor = "Gabriel García Márquez" año="1967"/>
+    <libro titulo="minecraft guia de redstone" autor="HarperKids" año="2013)"/>
+    <libro titulo="las mil y una noches" autor="anonimo" año="entre los siglos VIII y XV"/>
+    <libro titulo="Don guijote de la mancha" autor="Miguel de Cervantes" año="1605"/>
+    <libro titulo="La odisea" autor = "Homero" año="siglo VIII a. C."/>
+    <libro titulo="Frankenstein" autor="Mary Shelley" año="1818"/>
+    <libro titulo="1984" autor="George Orwell" año="1949"/>
+    <libro titulo="Fallen London" autor="Echo Bazaar" año="2009"/>
+    <libro titulo="El Principito" autor="Antoine De Saint-Exupéry" año="1943"/>
+    <libro titulo="El gran Gatsby" autor="F. Scott Fitzgerald" año="1925"/>
+</libros>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo>
+    <libro id="bk101">
+        <titulo>Programación en java</titulo>
+        <autor>Oscar lopez</autor>
+        <precio moneda = "USD">25.50</precio>
+        <publicacion>2023-09-01</publicacion>
+    </libro>
+</catalogo>

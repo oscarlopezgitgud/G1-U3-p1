@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo>
+    <producto>
+        <nombre>Smartphone XYZ</nombre>
+        <descripcion>Un Smartphone avanzado con ecelentes estadisticas</descripcion>
+        <precio>499.99</precio>
+        <caracteristicas>
+            <caracteristica nombre = "pantalla">5.5 pulgadas</caracteristica>
+            <caracteristica nombre = "procesador">Snapdragon 855</caracteristica>
+            <caracteristica nombre = "pantalla">6 GB</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto>
+        <nombre>Tablet ABC</nombre>
+        <descripcion>Una tablet versatil para el trabajo y el entretenimiento</descripcion>
+        <precio>299.99</precio>
+        <caracteristicas>
+            <caracteristica nombre="Pantalla">10.1 pulgadas</caracteristica>
+            <caracteristica nombre="Procesador">Intel Core i5</caracteristica>
+            <caracteristica nombre="Memoria interna">128 GB</caracteristica>
+            <caracteristica nombre="Sistema operativo">Android 10</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto>
+        <nombre>Dell, Pro QCS1250 SFF</nombre>
+        <descripcion>Todos los precios están sujetos a cambio sin previo aviso</descripcion>
+        <precio>7,424</precio>
+        <caracteristicas>
+            <caracteristica nombre="Procesador">i5-14500</caracteristica>
+            <caracteristica nombre="Memoria ram">8GB RAM</caracteristica>
+            <caracteristica nombre="Memoria interna">SSD 512GB</caracteristica>
+            <caracteristica nombre="Unidad de Estado Solido">512 GB</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto>
+        <nombre>HP, ProBook 460 G11</nombre>
+        <descripcion>Laptop para trabajo de mediana exigencia</descripcion>
+        <precio>9,195</precio>
+        <caracteristicas>
+            <caracteristica nombre="Pantalla">40,6 cm</caracteristica>
+            <caracteristica nombre="Procesador">Intel® Core™ Ultra 5-125U</caracteristica>
+            <caracteristica nombre="Gráficos">Tarjeta gráfica Intel®</caracteristica>
+            <caracteristica nombre="Inalámbrico">Tarjeta inalámbrica Intel®</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto>
+        <nombre>HP, ProBook 4 G1i</nombre>
+        <descripcion>Una laptop versatil para el trabajo y el entretenimiento</descripcion>
+        <precio>10,026</precio>
+        <caracteristicas>
+            <caracteristica nombre="Pantalla">16 pulgadas</caracteristica>
+            <caracteristica nombre="Procesador">Core Ultra 5</caracteristica>
+            <caracteristica nombre="Sistema Operativo">Windows 11 Pro</caracteristica>
+            <caracteristica nombre="Tarjeta de Video">Intel Graphics</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto>
+        <nombre>MacBook Neo</nombre>
+        <descripcion>Una laptop versatil para el trabajo y el entretenimiento</descripcion>
+        <precio>6,817</precio>
+        <caracteristicas>
+            <caracteristica nombre="Pantalla">16 pulgadas</caracteristica>
+            <caracteristica nombre="Procesador">A18 Pro</caracteristica>
+            <caracteristica nombre="Sistema Operativo">macOS Tahoe Color Citrus</caracteristica>
+            <caracteristica nombre="Memoria RAM">8GB</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto>
+        <nombre>Logitech, M90</nombre>
+        <descripcion>Tecnología de sensor: Seguimiento óptico DPI (mín./máx.) 1000±</descripcion>
+        <precio>49</precio>
+        <caracteristicas>
+            <caracteristica nombre="Requisitos">Windows XP</caracteristica>
+            <caracteristica nombre="Detelles fisicos">gris: 72% de material reciclado</caracteristica>
+            <caracteristica nombre="Longitud del cable">180 cm</caracteristica>
+            <caracteristica nombre="Peso">90g</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto>
+        <nombre>Logitech, Keyboard K120</nombre>
+        <descripcion>Diseño resistente a salpicaduras (No sumerjas el teclado en ningún líquido)</descripcion>
+        <precio>109</precio>
+        <caracteristicas>
+            <caracteristica nombre="Requisitos">Windows XP</caracteristica>
+            <caracteristica nombre="pulsaciones">10 millones</caracteristica>
+            <caracteristica nombre="Distribución de teclado">Español</caracteristica>
+            <caracteristica nombre="Peso">550g</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto>
+        <nombre>Logitech, H390</nombre>
+        <descripcion>Diseño resistente a salpicaduras (No sumerjas el teclado en ningún líquido)</descripcion>
+        <precio>109</precio>
+        <caracteristicas>
+            <caracteristica nombre="Requisitos">Windows® o macOS</caracteristica>
+            <caracteristica nombre="capacidad">micrófono</caracteristica>
+            <caracteristica nombre="Adaptador">Puerto USB </caracteristica>
+            <caracteristica nombre="Peso">0,197 kg</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto>
+        <nombre>Logitech, Webcam Brio 100 Graphite</nombre>
+        <descripcion>Diseño resistente a salpicaduras (No sumerjas el teclado en ningún líquido)</descripcion>
+        <precio>321</precio>
+        <caracteristicas>
+            <caracteristica nombre="calidad de gravacion">Full HD 1080P</caracteristica>
+            <caracteristica nombre="tipo de enfoque">Foco fijo</caracteristica>
+            <caracteristica nombre="Radio de acción del micrófono">1 metro </caracteristica>
+            <caracteristica nombre="longuitud de cable">1,5 m</caracteristica>
+        </caracteristicas>
+    </producto>
+</catalogo>

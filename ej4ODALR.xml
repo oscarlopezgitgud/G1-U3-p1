@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<empleados>
+    <empleado>
+        <nombre>Daniel</nombre>
+        <apellido>Alfonso</apellido>
+        <edad>17</edad>
+        <departamentos>Ventas</departamentos>
+        <cargo>Ejecutivo de ventas</cargo>
+    </empleado>
+    <empleado>
+        <nombre>Jonathan</nombre>
+        <apellido>Torres</apellido>
+        <edad>18</edad>
+        <departamentos>Finanzas</departamentos>
+        <cargo>Analista financiero</cargo>
+    </empleado>
+    <empleado>
+        <nombre>Jonathan</nombre>
+        <apellido>pernillo</apellido>
+        <edad>17</edad>
+        <departamentos>Marketing</departamentos>
+        <cargo>Especialista en redes sociales</cargo>
+    </empleado>
+</empleados>
